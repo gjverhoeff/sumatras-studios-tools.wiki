@@ -13,3 +13,27 @@ Formula used: x(360/65536)
 
 
 ***
+
+
+### Rotational Unreal Units to Radian
+
+Formula used: x(ℼ/32768)
+
+
+***
+
+### Degrees to Rotational Unreal Units
+
+Formula used: x(65536/360)
+
+
+***
+
+### Radian to Rotational Unreal Units
+
+Formula used: x(32768/ℼ)
+
+
+***
+
+
