@@ -2,10 +2,10 @@ Some nodes related to time to be used in Unreal Engine 5.
 
 ***
 
-### Local Time to Text
+### Local System Time to Text
 
 
-System Local Time to Text node with option to switch between 12/24 and display seconds. 
+Local System Time to Text node with option to switch between 12/24 and display seconds. 
 
 
 ***
@@ -13,7 +13,7 @@ System Local Time to Text node with option to switch between 12/24 and display s
 ### Local Time to String
 
 
-System Local Time to String node with option to switch between 12/24 and display seconds. 
+Local System Time to String node with option to switch between 12/24 and display seconds. 
 
 
 ***
