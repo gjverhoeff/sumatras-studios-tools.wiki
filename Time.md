@@ -10,7 +10,7 @@ Local System Time to Text node with option to switch between 12/24 and display s
 
 ***
 
-### Local Time to String
+### Local System Time to String
 
 
 Local System Time to String node with option to switch between 12/24 and display seconds. 
