@@ -36,4 +36,16 @@ Formula used: x(32768/ℼ)
 
 ***
 
+# Time
+
+***
+
+### Local Time to Text
+
+System Local Time to Text node with option to switch between 12/24 and display seconds. 
+
+
+***
+
+
 
