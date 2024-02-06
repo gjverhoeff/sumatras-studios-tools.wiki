@@ -9,6 +9,8 @@ Local System Time to Text node with option to switch between 12/24, choose to di
 
 ![LocalSystemTimeToTextNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/LocalSystemTimeToText.png?raw=true)
 
+[YouTube Tutorial](https://www.youtube.com/watch?v=-N8uKy3Sf4o)
+
 ***
 
 ### Local System Time to String
@@ -18,5 +20,5 @@ Local System Time to String node with option to switch between 12/24, choose to 
 
 ![LocalSystemTimeToStringNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/LocalSystemTimeToString.png?raw=true)
 
-
+[YouTube Tutorial](https://www.youtube.com/watch?v=-N8uKy3Sf4o)
 ***
