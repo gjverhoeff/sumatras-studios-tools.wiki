@@ -11,7 +11,7 @@ More information and original tip from this [Reddit Post](https://www.reddit.com
 
 ![IsSteamDeckNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/IsSteamDeck.png?raw=true)
 
-[https://www.youtube.com/watch?v=9KUCZnq1FXs](YouTube Tutorial)
+[YouTube Tutorial](https://www.youtube.com/watch?v=9KUCZnq1FXs)
 
 ***
 
