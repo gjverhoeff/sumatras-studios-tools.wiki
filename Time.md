@@ -15,5 +15,7 @@ Local System Time to Text node with option to switch between 12/24, choose to di
 
 Local System Time to String node with option to switch between 12/24, choose to display AM/PM and seconds.
 
+![LocalSystemTimeToStringNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/LocalSystemTimeToString.png?raw=true)
+
 
 ***
