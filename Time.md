@@ -7,6 +7,7 @@ Some nodes related to time to be used in Unreal Engine 5.
 
 Local System Time to Text node with option to switch between 12/24, choose to display AM/PM and seconds.
 
+![LocalSystemTimeToTextNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/LocalSystemTimeToText.png?raw=true)
 
 ***
 
