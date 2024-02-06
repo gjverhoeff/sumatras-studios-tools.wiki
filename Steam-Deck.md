@@ -9,6 +9,7 @@ Returns **true** if game is running on a Steam Deck.
 
 More information and original tip from this [Reddit Post](https://www.reddit.com/r/unrealengine/comments/14law2y/tip_heres_a_method_for_determining_whether_your/)
 
+![IsSteamDeckNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/IsSteamDeck.png?raw=true)
 
 ***
 
@@ -18,5 +19,6 @@ Returns **true** if game is running on a SteamOS in Gaming Mode. Best is to chec
 
 More information and original tip from this [Reddit Post](https://www.reddit.com/r/unrealengine/comments/14law2y/tip_heres_a_method_for_determining_whether_your/)
 
+![IsSteamOSInGamingModeNode](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/IsSteamOSinGamingMode.png?raw=true)
 
 ***
