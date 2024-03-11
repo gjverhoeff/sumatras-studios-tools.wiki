@@ -4,7 +4,7 @@ Nodes to specifically use with Steam Deck.
 
 ### Get TikTok Video URL
 
-Gives an URL of a TikTok Video of the given videoID that can be used in media player. This node is not using an API and if the rules of TikTok changes this node might not work anymore. 
+Gives an URL of a TikTok Video of the given videoID that can be used in media player. This node is not using an official API and if the rules of TikTok changes this node might not work anymore. 
 
 The ID can be found in the URL of a single TikTok. For example with the link https://www.tiktok.com/@jessicastropko/video/7321856007918095662 the VideoID is 7321856007918095662.
 
