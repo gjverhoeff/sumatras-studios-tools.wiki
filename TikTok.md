@@ -1,4 +1,3 @@
-Nodes to specifically use with Steam Deck.
 
 ***
 
