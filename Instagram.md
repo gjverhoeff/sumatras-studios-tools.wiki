@@ -4,7 +4,7 @@ Nodes to interface with the Instagram API
 
 ### Get Instagram UserID (Basic Display API)
 
-You will need to generate an Access Token for the Instagram Basic Display API on the META Developer page. With this access token you can use this node to get your own UserID to be used in other nodes. 
+You will need to generate an Access Token for the Instagram Basic Display API on the [META Developer Page](https://developers.facebook.com/). With this access token you can use this node to get your own UserID to be used in other nodes. 
 
 ![GetInstagramUserID](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/GetInstagramUserID.png?raw=true)
 
