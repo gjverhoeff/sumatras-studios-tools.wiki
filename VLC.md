@@ -1,6 +1,6 @@
 ### Get VLC Status
 
-Gives Status information about the currently played media of VLC over HTTP. Make sure that HTTP Interface is enabled for VLC and that it is reachable over the network. For more information about the HTTP interface and setting this up within VLC check [THIS LINK](https://hobbyistsoftware.com/vlcsetup-win-manual-2).
+Gives VLC Status information about the currently played media of VLC over HTTP. Make sure that HTTP Interface is enabled for VLC and that it is reachable over the network. For more information about the HTTP interface and setting this up within VLC check [THIS LINK](https://hobbyistsoftware.com/vlcsetup-win-manual-2).
 
 Information includes:
 * Title (String)
