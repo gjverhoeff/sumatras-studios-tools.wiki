@@ -1,0 +1,16 @@
+### Get VLC Status
+
+Gives Status information about the currently played media of VLC over HTTP. Make sure that HTTP Interface is enabled for VLC and that it is reachable over the network. For more information about the HTTP interface and setting this up within VLC check [THIS LINK](https://hobbyistsoftware.com/vlcsetup-win-manual-2).
+
+Information includes:
+* Title (String)
+* Artist (String)
+* File Name (String)
+* Media Lenght (Integer) in Seconds
+* Media Postion (Float) from 0 to 1 where 0 is the beginning and 1 is the end
+
+
+![GetVLCStatus](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/VLCStatus.png?raw=true)
+
+
+***
