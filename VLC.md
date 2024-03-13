@@ -5,7 +5,7 @@ Gives VLC Status information about the currently played media of VLC over HTTP. 
 Information includes:
 * Title (String)
 * Artist (String)
-* File Name (String)
+* Album Art Media URL (String) that can be used with the native Download Image node to use as a texture
 * Media Lenght (Integer) in Seconds
 * Media Postion (Float) from 0 to 1 where 0 is the beginning and 1 is the end
 
