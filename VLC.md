@@ -9,6 +9,7 @@ Information includes:
 * Media Lenght (Integer) in Seconds
 * Media Postion (Float) from 0 to 1 where 0 is the beginning and 1 is the end
 
+[YouTube Tutorial](https://www.youtube.com/watch?v=-38ac533eJ8)
 
 ![GetVLCStatus](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/VLCStatus.png?raw=true)
 
