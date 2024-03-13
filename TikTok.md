@@ -7,6 +7,8 @@ Gives an URL of a TikTok Video of the given videoID that can be used in media pl
 
 The ID can be found in the URL of a single TikTok. For example with the link https://www.tiktok.com/@jessicastropko/video/7321856007918095662 the VideoID is 7321856007918095662.
 
+[YouTube Tutorial](https://www.youtube.com/watch?v=vhbl1tCYpVE)
+
 
 ![GetTikTokVideo](https://github.com/gjverhoeff/sumatras-studios-tools/blob/main/images/GetTikTokVideoURL.png?raw=true)
 
