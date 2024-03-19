@@ -1,5 +1,7 @@
 Nodes to interface with the webserver of Resolume Arena (make sure to enable it within preferences). 
 
+[More information on the website of Resolume.](https://resolume.com/support/en/restapi#:~:text=To%20start%20a%20Resolume%20web,to%20enable%20the%20web%20server.)
+
 ***
 
 ### Trigger Resolume Arena Column
