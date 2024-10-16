@@ -1,6 +1,9 @@
 
 ***
 
+# DOES NOT WORK ANYMORE. 
+Leaving wiki page up as reference for older releases of Sumatras Studios Tools Plugin. 
+
 ### Get TikTok Video URL (Experimental)
 
 Gives an URL of a TikTok Video of the given videoID that can be used in media player. This node is not using an official API and if the rules of TikTok changes this node might not work anymore. 
